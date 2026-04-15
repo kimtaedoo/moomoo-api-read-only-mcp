@@ -1,0 +1,25 @@
+[project]
+name = "moomoo-api-read-only-mcp"
+version = "0.1.0"
+description = "Read-only MCP server for market data via moomoo OpenAPI/OpenD"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "OpenAI" }]
+dependencies = [
+  "mcp[cli]>=1.2.0",
+  "moomoo-api>=9.4.5408",
+  "pandas>=2.0.0",
+]
+
+[project.scripts]
+moomoo-api-read-only-mcp = "moomoo_api_read_only_mcp.main:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "moomoo-read-only": {
+      "command": "C:\\Users\\yasut\\OneDrive\\デスクトップ\\MCPs\\moomoo-api-read-only-mcp\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "moomoo_api_read_only_mcp"
+      ],
+      "env": {
+        "MOOMOO_OPEND_HOST": "127.0.0.1",
+        "MOOMOO_OPEND_PORT": "11111",
+        "MOOMOO_MCP_TRANSPORT": "stdio"
+      }
+    }
+  }
+}
