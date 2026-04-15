@@ -1,6 +1,7 @@
 # moomoo-api-read-only-mcp
 
 moomoo OpenAPI / OpenD から **参照専用** で市場データを取得する Python 製 MCP サーバーです。
+100% ChatGPTを利用して実装しています。
 
 このプロジェクトは次の方針で作っています。
 
